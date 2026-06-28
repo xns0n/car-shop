@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+    />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Car order form</title>
+    <link rel="stylesheet" href="../assets/css/main.css" />
+  </head>
+  <body>
+    <a href="../index.html">Home </a>
+    <form>
+      <fieldset>
+        <legend>Personal info</legend>
+
+        <div class="form-elem">
+          <label for="firstName">First Name</label>
+          <input type="text" id="firstName" />
+        </div>
+        <div class="form-elem">
+          <label for="lastName">Last Name</label>
+          <input type="text" id="lastName" />
+        </div>
+        <div class="form-elem">
+          <label for="birthday">Birthday</label>
+          <input type="datetime-local" id="birthday" name="birthdayTime" />
+        </div>
+        <div class="form-elem-gender">
+          <p class="label-title">Gender</p>
+          <div>
+            <label for="maleRad">Male</label>
+            <input type="radio" name="persInf" id="maleRad" />
+            <label for="femaleRad">Female</label>
+            <input type="radio" name="persInf" id="femaleRad" />
+          </div>
+        </div>
+        <div>
+          <div class="form-elem">
+            <label for="driveExp">Drive experience</label>
+            <select name="driveExp" id="driveExp">
+              <option value="---" selected>---</option>
+              <option value="beginner">Beginner</option>
+              <option value="oneYear">1 years</option>
+              <option value="twoYear">2 years</option>
+              <option value="moreThreeYear">more than 3 years</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Contacts</legend>
+        <div class="form-elem">
+          <label for="email">Email</label>
+          <input type="email" id="email" />
+        </div>
+        <div class="form-elem">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" />
+        </div>
+        <div class="form-elem">
+          <label for="address">Address</label>
+          <textarea id="address" rows="6" cols="17"></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Car info</legend>
+        <div class="form-elem">
+          <label for="brandSelect">Brand</label>
+          <select name="brandSelect" id="brandSelect">
+            <option value="---" selected>---</option>
+            <option value="ford">Ford</option>
+            <option value="toyota">Toyota</option>
+            <option value="bmw">BMW</option>
+          </select>
+        </div>
+        <div class="form-elem">
+          <label for="modelSelect">Model</label>
+          <select name="modelSelect" id="modelSelect">
+            <option value="---" selected>---</option>
+            <option value="bronco">Bronco</option>
+            <option value="mustang">Mustang</option>
+            <option value="grCorolla">GR Corolla</option>
+            <option value="aristo">Aristo</option>
+            <option value="3Series">3 Series</option>
+            <option value="5Series">5 Series</option>
+          </select>
+        </div>
+
+        <div class="form-elem">
+          <label for="usedCheck">Used</label>
+          <input type="checkbox" name="usedCheck" id="usedCheck" />
+        </div>
+
+        <div class="form-elem">
+          <p class="label-title">Color</p>
+          <div>
+            <label for="redCol">Red</label>
+            <input type="radio" name="color" id="redCol" />
+            <label for="blackCol">Black</label>
+            <input type="radio" name="color" id="blackCol" />
+            <label for="blueCol">Blue</label>
+            <input type="radio" name="color" id="blueCol" />
+            <label for="whiteCol">White</label>
+            <input type="radio" name="color" id="whiteCol" />
+            <label for="greyCol">Grey</label>
+            <input type="radio" name="color" id="greyCol" />
+          </div>
+        </div>
+
+        <div class="form-elem">
+          <label for="range">Price</label>
+          <input
+            type="range"
+            id="range"
+            name="price"
+            min="15000"
+            max="70000"
+            step="5000"
+            list="markers"
+          />
+          <datalist id="markers">
+            <option value="15000" label="15000"></option>
+            <option value="20000" label="20000"></option>
+            <option value="25000" label="25000"></option>
+            <option value="30000" label="30000"></option>
+            <option value="35000" label="35000"></option>
+            <option value="40000" label="40000"></option>
+            <option value="45000" label="45000"></option>
+            <option value="50000" label="50000"></option>
+            <option value="55000" label="55000"></option>
+            <option value="60000" label="60000"></option>
+            <option value="65000" label="65000"></option>
+            <option value="70000" label="70000"></option>
+          </datalist>
+        </div>
+      </fieldset>
+      <div class="form-button">
+        <input type="reset" value="Cancel" />
+        <input type="submit" value="OK" />
+      </div>
+    </form>
+  </body>
+</html>
