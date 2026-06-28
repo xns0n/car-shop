@@ -1,0 +1,48 @@
+table {
+  border: 2px solid teal;
+  border-collapse: separate;
+}
+
+th,
+td {
+  font-weight: bold;
+  border: 2px solid teal;
+  padding: 3px;
+  text-align: center;
+}
+
+form {
+  width: 600px;
+  border: black solid 3px;
+  padding: 10px;
+}
+
+fieldset {
+  margin-bottom: 15px;
+}
+
+.label-title {
+  margin: 0 0 0 40px;
+}
+
+.form-elem-gender {
+  margin-bottom: 12px;
+}
+
+input[type="range"] {
+  width: 500px;
+  margin: 0;
+}
+
+datalist {
+  display: flex;
+  justify-content: space-between;
+}
+
+option {
+  padding: 3px;
+}
+
+.form-button {
+  margin: 10px 0 15px 15px;
+}
